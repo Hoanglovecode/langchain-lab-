@@ -1,0 +1,22 @@
+[project]
+name = "llamaindex-ollama"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Lê Văn Hoàng(Math)", email = "Van.Hoang.10.05.2007@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "llama-index-core==0.14.26",
+    "llama-index-embeddings-ollama==0.11.0",
+    "llama-index-llms-ollama==0.12.0",
+    "llama-index-readers-file==0.8.0",
+]
+
+[project.scripts]
+llamaindex-ollama = "llamaindex_ollama:main"
+
+[build-system]
+requires = ["uv_build>=0.13.0,<0.14.0"]
+build-backend = "uv_build"
